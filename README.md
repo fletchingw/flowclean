@@ -1,7 +1,5 @@
 <img width="1024" height="573" alt="image" src="https://github.com/user-attachments/assets/6d52c2a9-9863-41e2-aae6-dfdf0e240af0" />
 <img width="1024" height="573" alt="image (1)" src="https://github.com/user-attachments/assets/542e2586-fb6a-46cd-af21-59aea83d9739" />
-<img width="1024" height="573" alt="image" src="https://github.com/user-attachments/assets/ee302a48-fefa-42ef-b7d2-b6bc5ad0d528" />
-<img width="1024" height="573" alt="image (1)" src="https://github.com/user-attachments/assets/adb8d1ce-476a-4b79-9f64-3b41c9fa54d3" />
 # FlowClean
 
 A lightweight, minimalist Windows desktop utility that automatically organizes your messy `Downloads` folder in real time—built with a modern liquid-glass interface.
